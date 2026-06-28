@@ -25,6 +25,7 @@
 - [WHOISXMLAPI](https://www.whoisxmlapi.com/)
 - [WHOISDS](https://www.whoisds.com/)
 - [DomainTools](https://whois.domaintools.com/)
+- [DomScan](https://domscan.net)
 
 ## RDAP
 
